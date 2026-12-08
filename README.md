@@ -140,4 +140,4 @@ The repository now includes [`.github/workflows/ci.yml`](.github/workflows/ci.ym
 
 ## License
 
-This repository is distributed under the MIT license. See [LICENSE](LICENSE).
+Realtime ChatApp is free software under the [MIT License](LICENSE).
